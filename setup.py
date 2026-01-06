@@ -6,8 +6,8 @@ with open("README.md", "r") as readme_file:
 
 
 setup_args = dict(
-    name='midgard-py',
-    version='0.0.1',
+    name='midgard_py',
+    version='0.0.2',
     description="",
     keywords=[],
     long_description=readme_text,
@@ -16,7 +16,7 @@ setup_args = dict(
     packages=find_packages(),
     author="Leo Ertuna",
     author_email="leo.ertuna@gmail.com",
-    url="https://github.com/jpleorx/midgard-py",
+    url="https://github.com/PanterAiLab/midgard-py",
     download_url='https://pypi.org/project/midgard-py/'
 )
 
